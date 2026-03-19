@@ -6,7 +6,7 @@ class BotChatService {
     try {
       print('in bot service');
       final response = await http.post(
-        Uri.parse("http://127.0.0.1:8000/chat"),
+        Uri.parse("https://predicto-backend-43oh.onrender.com/chat"),
         headers: {"Content-Type": "application/json"},
         body: jsonEncode({"message": message}),
       );
